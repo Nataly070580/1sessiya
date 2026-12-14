@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Час поддержки — 1sessiya.ru</title>
+  <style>
+    :root { --accent: #d4a5a7; --dark: #5a463a; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9f7f6;
+      color: var(--dark);
+      line-height: 1.6;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 60px 0 30px;
+      border-bottom: 1px solid #eee;
+    }
+    h1 { font-size: 2.4rem; margin-bottom: 12px; }
+    .subtitle { font-size: 1.1rem; color: #8a7a70; margin-bottom: 40px; }
+    .card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      margin-bottom: 30px;
+    }
+    .price {
+      font-size: 1.8rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: opacity .2s;
+    }
+    button:hover { opacity: 0.9; }
+    footer { text-align: center; margin-top: 50px; font-size: 0.9rem; color: #aaa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Час поддержки</h1>
+      <p class="subtitle">Одна мягкая встреча — чтобы выговориться и посмотреть на ситуацию со стороны. Без оценок и без обязательства «продолжать».</p>
+    </header>
+
+    <div class="card">
+      <p>Это самостоятельная встреча на один час. Не старт долгой терапии, а просто возможность поговорить о том, что сейчас тяжело.</p>
+      <ul>
+        <li>Конфиденциальный разговор.</li>
+        <li>Взгляд со стороны.</li>
+        <li>Один простой шаг, который можно сделать сразу.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p>Стоимость: <span class="price">950 ₽</span> за 60 минут.</p>
+      <p style="margin-top: 20px;">После сообщения мы согласуем время. Оплата — после подтверждения.</p>
+      <button href="https://vk.com/im?sel=ВАШ_ID">Написать мне</button>
+    </div>
+
+    <footer>1sessiya.ru</footer>
+  </div>
+</body>
+</html>
