@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair Display:wght@700&display=swap" rel="stylesheet">
   <title>Час поддержки — 1sessiya.ru</title>
   <style>
     :root { --accent: #d4a5a7; --dark: #5a463a; }
@@ -67,7 +68,21 @@
 <body>
   <div class="container">
     <header>
-      <h1>"Час поддержки" от Натальи Бодакиной</h1>
+      h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em; /* чуть больше «воздуха» между буквами — выглядит изящнее */
+}
+      <header>
+  <h1>Час поддержки</h1>
+  <p class="author">Наталья Бодакина</p>
+</header>.author {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  font-size: 0.9rem;
+  color: #8a7a70;
+  margin-top: 10px;
+}
       <p class="subtitle">Одна мягкая встреча — чтобы выговориться и посмотреть на ситуацию со стороны. Без оценок и без обязательства «продолжать».</p>
     </header>
 
